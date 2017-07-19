@@ -1,1 +1,3 @@
-Welcome to the WoWs Info wiki!
+English
+中文
+日本語
