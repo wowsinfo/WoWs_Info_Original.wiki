@@ -14,6 +14,7 @@ WoWs Info uses (personal rating system)[https://wows-numbers.com/personal/rating
 - Useful charts
 - Rank information
 A few features need to be unlocked by purchasing Pro (US$2.99)
+
 Point system is developed so that free users could access more features by watching video ads.
 
 # From developer
