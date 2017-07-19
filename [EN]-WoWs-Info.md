@@ -13,9 +13,8 @@ WoWs Info uses [personal rating system](https://wows-numbers.com/personal/rating
 - Friend list
 - Useful charts
 - Rank information
-A few features need to be unlocked by purchasing Pro (US$2.99)
 
-Point system is developed so that free users could access more features by watching video ads.
+A few features need to be unlocked by purchasing Pro (US$2.99). Point system is developed so that free users could access more features by watching video ads.
 
 # From developer
 Back in January, I was making a windows application to check statistics of enemy destroyers. Well, it was not great because you have to switch between game and application. Then, I decided to make a mobile application. There were several great assistants on Android but none on IOS. Therefore, WoWs Info IOS was developed. It is my first ever IOS application and it is not well organized. In the future, there may be an Android version. See you then.
