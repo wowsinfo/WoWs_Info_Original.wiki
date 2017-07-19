@@ -1,7 +1,7 @@
 # WoWs Info
 WoWs Info is an unofficial open sources assistant for [World of Warships](https://worldofwarships.com/). Currently, it supports all main servers(NA, EU, RU, ASIA) and (the Chinese server)[http://wows.kongzhong.com/].
 # Personal Rating
-WoWs Info uses (personal rating system)[https://wows-numbers.com/personal/rating] to reflect how much damage a player could deal, average frag and its win rate. *Please do not ever judge other players by their rating.*
+WoWs Info uses (personal rating system)[https://wows-numbers.com/personal/rating] to reflect how much damage a player could deal, average frag and its win rate. **Please do not ever judge other players by their rating.**
 # Features
 - Game news
 - Useful websites
@@ -22,4 +22,5 @@ Back in January, I was making a windows application to check statistics of enemy
 
 # Disclaimer
 All information is from WarGaming API and kongzhong.com
+
 World of Warships is trademark of Wargaming.net
